@@ -1,0 +1,27 @@
+/* медіа-запит для екранів з шириною до 760-1140 */
+@media(max-width: 1140px) {
+	body{
+		background-color:   pink;
+	}
+    .header-title{
+    font-size: 46px;
+    color:     lightgreen;
+    }
+    .header-subtitle{
+    font-size: 24px;
+    color:    lightgreen;
+    }
+    .card{ 
+         width: calc(50% - 15px);
+    }
+    .footer{
+    	padding-top: 50px;
+    	padding-bottom: 50px;
+    }
+    .footer-row > * + *{
+    	margin-bottom: 40px;
+    }
+    .footer-icons-list ul{
+    	justify-content: center;
+    }
+}
